@@ -8,6 +8,8 @@
 
 ---
 
+> **🏢 Production NGO ERP Suite (`Top System`):** Looking for our turnkey, production-deployed NGO ERP for Bangladeshi NGOs & development organizations (NGOAB FD-6/FD-7, Donor Fund Accounting, Microfinance, HR & Field Ops)? Explore **[Top NGO ERP on topsystem.bd](https://topsystem.bd/products/top-ngo-erp)** and read the **[SAWAB Bangladesh Deployment Case Study](https://topsystem.bd/case-studies/sawab-ngo-erp)**.
+
 ## ⚡ Current Project Status: In Active Development & Research
 
 > **Note to Visitors & Reviewers**:
